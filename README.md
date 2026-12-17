@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="icon.png" width="96" alt="Limitly logo">
-</p>
-
 <h1 align="center">Limitly</h1>
 
 <p align="center">A launcher for your Roblox games, for Windows.</p>
